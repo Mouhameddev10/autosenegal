@@ -1,0 +1,23 @@
+# Prioriser index.php
+DirectoryIndex index.php index.html
+
+RewriteEngine On
+
+# Empêcher le caching des fichiers CSS/JS pour le développement
+<FilesMatch "\.(css|js)$">
+    FileETag None
+    Header unset ETag
+    Header set Cache-Control "max-age=0, no-cache, no-store, must-revalidate"
+    Header set Pragma "no-cache"
+    Header set Expires "Wed, 11 Jan 1984 05:00:00 GMT"
+</FilesMatch>
+
+# Rediriger les requêtes API vers les fichiers PHP correspondants
+RewriteRule ^api/cars/?$ api/cars.php [QSA,L]
+RewriteRule ^api/cars/([0-9]+)/?$ api/cars.php?id=$1 [QSA,L]
+RewriteRule ^api/login/?$ api/login.php [QSA,L]
+RewriteRule ^api/logout/?$ api/logout.php [QSA,L]
+RewriteRule ^api/carts/?$ api/carts.php [QSA,L]
+RewriteRule ^api/carts/([0-9]+)/?$ api/carts.php?id=$1 [QSA,L]
+RewriteRule ^api/orders/?$ api/orders.php [QSA,L]
+RewriteRule ^api/admin/clients/?$ api/clients.php [QSA,L]

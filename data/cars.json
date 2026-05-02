@@ -1,0 +1,98 @@
+[
+  {
+    "id": 1,
+    "name": "Mercedes-Benz G63 AMG",
+    "price": 85000000,
+    "category": "SUV",
+    "description": "SUV de luxe exceptionnel avec design emblématique et performances hors-normes.",
+    "image": "https://images.unsplash.com/photo-1617654112369-920fb567b0b6?w=800&q=80"
+  },
+  {
+    "id": 2,
+    "name": "BMW M8 Competition",
+    "price": 92000000,
+    "category": "Sport",
+    "description": "Berline sportive allemande au sommet de la technologie et du luxe.",
+    "image": "https://images.unsplash.com/photo-1549924231-f129b911e442?w=800&q=80"
+  },
+  {
+    "id": 3,
+    "name": "Audi RS7 Sportback",
+    "price": 78000000,
+    "category": "GT",
+    "image": "https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=800&q=80",
+    "description": "Gran Turismo au design élégant et aux performances remarquables."
+  },
+  {
+    "id": 4,
+    "name": "Porsche 911 Turbo S",
+    "price": 110000000,
+    "category": "Sport",
+    "image": "https://images.unsplash.com/photo-1583121274602-3e2820c69888?w=800&q=80",
+    "description": "Légende des voitures de sport, allant perfection et performance."
+  },
+  {
+    "id": 5,
+    "name": "McLaren 720S",
+    "price": 125000000,
+    "description": "Supercar britannique à moteur V8 biturbo de 4.0L, 720 ch, châssis Monocage II, aérodynamique active et accélération 0-100 km/h en 2,9 s.",
+    "image": "https://images.unsplash.com/photo-1544636331-e26879cd4d9b?w=800&q=80",
+    "category": "Sport"
+  },
+  {
+    "id": 6,
+    "name": "Mercedes-AMG SL 63",
+    "price": 98000000,
+    "description": "Roadster V8 biturbo AMG, 585 ch, toit rigide repliable, habitacle numérique MBUX et sonorité sport signature AMG.",
+    "image": "https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?w=800&q=80",
+    "category": "Sport"
+  },
+  {
+    "id": 7,
+    "name": "Tesla Model S Plaid",
+    "price": 72000000,
+    "description": "Berline électrique tri-moteur, plus de 1000 ch cumulés, transmission intégrale, Autopilot et intérieur minimaliste premium.",
+    "image": "https://images.unsplash.com/photo-1560958089-b8a1929cea89?w=800&q=80",
+    "category": "Électrique"
+  },
+  {
+    "id": 8,
+    "name": "Aston Martin DB11",
+    "price": 118000000,
+    "description": "GT anglais au V8 biturbo AMG ou V12, design aluminium, habitacle cuir artisanal et sonorité distincte Aston Martin.",
+    "image": "https://images.unsplash.com/photo-1568605117036-5fe5e7bab0b7?w=800&q=80",
+    "category": "GT"
+  },
+  {
+    "id": 9,
+    "name": "Range Rover Sport SVR",
+    "price": 92000000,
+    "description": "SUV haute performance V8 suralimenté, suspension pneumatique, modes terrain avancés et finitions HSE.",
+    "image": "https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?w=800&q=80",
+    "category": "SUV"
+  },
+  {
+    "id": 10,
+    "name": "Chevrolet Corvette Stingray",
+    "price": 68000000,
+    "description": "Sportive américaine mid-engine V8 6.2L, architecture monocoque, boîte robotisée à double embrayage et design agressif.",
+    "image": "https://images.unsplash.com/photo-1494976388531-d1058494cdd8?w=800&q=80",
+    "category": "Sport"
+  },
+  {
+    "id": 11,
+    "name": "Bentley Flying Spur",
+    "price": 135000000,
+    "description": "Berline de luxe W12 ou V8, quatre roues motrices, intérieur sur mesure Mulliner et confort de route exceptionnel.",
+    "image": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&q=80",
+    "category": "GT"
+  },
+  {
+    "id": 12,
+    "name": "Porsche Taycan Turbo S",
+    "price": 105000000,
+    "description": "Berline électrique sportive, 761 ch en overboost, charge rapide 800V, tenue de route Porsche et finition cuir partielle.",
+    "image": "https://images.unsplash.com/photo-1606664515524-ed2f786a0bd6?w=800&q=80",
+    "category": "Électrique"
+  }
+]
